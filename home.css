@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 50px;
+    text-align: center;
+    border: 50px;
+    color: blue;
+    padding: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: aquamarine;
+    border-radius: 30px;
+
+}
+
+.a {
+    display: flex;
+    gap: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+    border: 30px;
+    padding-left: 40px;
+    padding-top: 10px;
+    border-radius: 50px;
+    background-color: blanchedalmond;
+width: 610px;
+    padding-bottom: 10px;
+
+}
+
+.b {
+    padding-top: 0px;
+
+}
+
+.c {
+    border: 50px;
+    border-radius: 20px;
+    background-color: burlywood;
+    padding-bottom: 500px;
+    background-image: url(GREEN\ HORIZON\ FARM\ 1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+    .d {
+    display: flex;
+    justify-content: center;
+}
+@media (max-width:400px) {
+    .a a {
+        font-size: 13px;
+
+    }
+
+    .a {
+        width: 340px !important;
+    }
+
+}
+@media (min-width:401px) and (max-width:470px) {
+    .a {
+        width: 340px !important;
+    }
+    .a a {
+        font-size: 13px;
+
+    } 
+    .d {
+    display: flex;
+    justify-content:center ;
+}
+}
